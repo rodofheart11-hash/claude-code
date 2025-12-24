@@ -198,8 +198,6 @@ Environment Variables:
       );
     }
 
-    // Add a delay between workflow triggers to avoid overwhelming the system
-    await new Promise(resolve => setTimeout(resolve, 1000));
   }
 
   console.log(
